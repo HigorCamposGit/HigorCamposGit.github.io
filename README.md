@@ -6,7 +6,6 @@
 
 - [📖 Sobre](#-sobre)
 - [🚀 Tecnologias utilizadas](#-tecnologias-utilizadas)
-- [🖥️ Preview](#-preview)
 - [📌 Créditos](#-créditos)
 
 ---
