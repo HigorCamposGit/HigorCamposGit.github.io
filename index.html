@@ -3,8 +3,8 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Portfólio Higor de Campos</title>
-  <meta name="description" content="Portfólio de Higor de Campos para o projeto da DIO.">
+  <title>Higor de Campos | Desenvolvedor Front-end</title>
+  <meta name="description" content="Portfólio de Higor de Campos: projetos front-end, formação em Sistemas para Internet e stack web.">
 
   <link rel="shortcut icon" href="favicon.ico" type="image/x-icon">
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.5/font/bootstrap-icons.css">
@@ -13,59 +13,45 @@
 </head>
 <body>
   <header class="header" id="home">
-    <nav class="nav--mobile hidden">
-      <ul class="menu menu--mobile">
-        <li class="menu__item">
-          <a class="menu__link active" href="#home">
-            <i class="menu__icon bi bi-house-door"></i>
-            <span class="menu__text">Home</span>
-          </a>
-        </li>
-        <li class="menu__item">
-          <a class="menu__link" href="#projetos">
-            <i class="menu__icon bi bi-window-stack"></i>
-            <span class="menu__text">Projetos</span>
-          </a>
-        </li>
-        <li class="menu__item">
-          <a class="menu__link" href="#sobre">
-            <i class="menu__icon bi bi-person"></i>
-            <span class="menu__text">Sobre</span>
-          </a>
-        </li>
-        <li class="menu__item">
-          <a class="menu__link" href="#contato">
-            <i class="menu__icon bi bi-envelope"></i>
-            <span class="menu__text">Contato</span>
-          </a>
-        </li>
+    <a class="brand" href="#home">HC</a>
+
+    <nav class="header__nav" aria-label="Navegação principal">
+      <ul class="menu menu-principal">
+        <li class="menu__item"><a class="menu__link active" href="#home">Home</a></li>
+        <li class="menu__item"><a class="menu__link" href="#projetos">Projetos</a></li>
+        <li class="menu__item"><a class="menu__link" href="#sobre">Sobre</a></li>
+        <li class="menu__item"><a class="menu__link" href="#contato">Contato</a></li>
       </ul>
     </nav>
 
-    <div class="menu-toggle">
-      <i class="bi bi-list"></i>
-    </div>
+    <button class="menu-toggle" type="button" aria-label="Abrir menu mobile" aria-expanded="false" aria-controls="mobile-nav">
+      <i class="bi bi-list" aria-hidden="true"></i>
+    </button>
 
-    <nav class="header__nav">
-      <ul class="menu menu-principal">
+    <nav class="nav--mobile hidden" id="mobile-nav" aria-label="Navegação mobile">
+      <ul class="menu menu--mobile">
         <li class="menu__item">
           <a class="menu__link active" href="#home">
-            <span class="menu__text">Home</span>
+            <i class="bi bi-house-door" aria-hidden="true"></i>
+            <span>Home</span>
           </a>
         </li>
         <li class="menu__item">
           <a class="menu__link" href="#projetos">
-            <span class="menu__text">Projetos</span>
+            <i class="bi bi-window-stack" aria-hidden="true"></i>
+            <span>Projetos</span>
           </a>
         </li>
         <li class="menu__item">
           <a class="menu__link" href="#sobre">
-            <span class="menu__text">Sobre</span>
+            <i class="bi bi-person" aria-hidden="true"></i>
+            <span>Sobre</span>
           </a>
         </li>
         <li class="menu__item">
           <a class="menu__link" href="#contato">
-            <span class="menu__text">Contato</span>
+            <i class="bi bi-envelope" aria-hidden="true"></i>
+            <span>Contato</span>
           </a>
         </li>
       </ul>
@@ -73,227 +59,128 @@
   </header>
 
   <main>
-    <div class="main__content1">
-      <h1>Projeto | Portfólio DIO</h1>
-      <p>Higor de Campos - Curitiba-PR.</p>
-      <ul class="menu menu--social">
-        <li>
-          <a class="menu__link" href="https://github.com/HigorCamposGit" target="_blank" rel="noopener noreferrer" aria-label="GitHub">
-            <i class="menu__icon bi bi-github"></i>
-          </a>
+    <section class="hero" aria-labelledby="hero-title">
+      <h1 id="hero-title">Higor de Campos</h1>
+      <p>Desenvolvedor Front-end — Curitiba, PR</p>
+      <a class="social-link" href="https://github.com/HigorCamposGit" target="_blank" rel="noopener noreferrer" aria-label="GitHub de Higor de Campos">
+        <i class="bi bi-github" aria-hidden="true"></i>
+      </a>
+    </section>
+
+    <section class="technologies" aria-labelledby="tech-title">
+      <h2 id="tech-title">Tecnologias</h2>
+      <ul class="technologies__list">
+        <li class="technologies__item">
+          <img class="technologies__logo" src="assets/images/tecnologias/html-5.png" alt="HTML5">
+        </li>
+        <li class="technologies__item">
+          <img class="technologies__logo" src="assets/images/tecnologias/css-3.png" alt="CSS3">
+        </li>
+        <li class="technologies__item">
+          <img class="technologies__logo" src="assets/images/tecnologias/JavaScript.png" alt="JavaScript">
         </li>
       </ul>
-    </div>
+    </section>
+
+    <section id="projetos" aria-labelledby="projetos-title">
+      <h2 id="projetos-title">Projetos</h2>
+      <div class="projects__container">
+        <article class="projects__card">
+          <img class="card__cover" src="assets/images/projects/josisbox.jpg" alt="Capa do projeto Ecommerce de Livros e eBooks">
+          <div class="card__body">
+            <h3 class="card__title">Ecommerce (Loja Virtual)</h3>
+            <p class="card__description">Comércio de Livros e eBooks</p>
+            <ul class="card__list">
+              <li>Listagem de favoritos</li>
+              <li>Carrinho de compras</li>
+              <li>Filtragem por preço e categoria</li>
+            </ul>
+            <div class="card__buttons">
+              <a class="btn btn--primary" href="https://github.com/HigorCamposGit" target="_blank" rel="noopener noreferrer">
+                <span>Ver Projeto</span>
+                <i class="bi bi-arrow-up-right" aria-hidden="true"></i>
+              </a>
+              <a class="btn" href="https://github.com/HigorCamposGit" target="_blank" rel="noopener noreferrer">
+                <span>GitHub</span>
+              </a>
+            </div>
+          </div>
+        </article>
+
+        <article class="projects__card">
+          <img class="card__cover" src="assets/images/projects/archstil.jpg" alt="Capa do projeto Blog de Arquitetura">
+          <div class="card__body">
+            <h3 class="card__title">Blog de Arquitetura</h3>
+            <p class="card__description">História dos Estilos Arquitetônicos</p>
+            <ul class="card__list">
+              <li>Postagens relacionadas</li>
+              <li>Filtragem por tags e categorias</li>
+              <li>Biografia do autor</li>
+            </ul>
+            <div class="card__buttons">
+              <a class="btn btn--primary" href="https://github.com/HigorCamposGit" target="_blank" rel="noopener noreferrer">
+                <span>Ver Projeto</span>
+                <i class="bi bi-arrow-up-right" aria-hidden="true"></i>
+              </a>
+              <a class="btn" href="https://github.com/HigorCamposGit" target="_blank" rel="noopener noreferrer">
+                <span>GitHub</span>
+              </a>
+            </div>
+          </div>
+        </article>
+
+        <article class="projects__card">
+          <img class="card__cover" src="assets/images/projects/games-store.jpg" alt="Capa do projeto Loja de Games">
+          <div class="card__body">
+            <h3 class="card__title">Loja de Games</h3>
+            <p class="card__description">Loja online de Games</p>
+            <ul class="card__list">
+              <li>Jogos para Celular</li>
+              <li>Jogos para PC</li>
+              <li>Jogos para Consoles</li>
+            </ul>
+            <div class="card__buttons">
+              <a class="btn btn--primary" href="https://github.com/HigorCamposGit" target="_blank" rel="noopener noreferrer">
+                <span>Ver Projeto</span>
+                <i class="bi bi-arrow-up-right" aria-hidden="true"></i>
+              </a>
+              <a class="btn" href="https://github.com/HigorCamposGit" target="_blank" rel="noopener noreferrer">
+                <span>GitHub</span>
+              </a>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section id="sobre" aria-labelledby="sobre-title">
+      <h2 id="sobre-title">Sobre mim</h2>
+      <p>
+        Sou Higor de Campos, desenvolvedor front-end com graduação em Sistemas para Internet pela UniCesumar (2017–2020) e formação complementar no Bootcamp Front-end da DIO. Sou do Espectro Autista Nível 1 de Suporte.
+      </p>
+      <p><strong>Idiomas:</strong> Inglês intermediário.</p>
+      <div class="about__actions">
+        <a class="btn btn--primary" href="https://www.linkedin.com/in/higor-de-campos-a3187b16b/" target="_blank" rel="noopener noreferrer">
+          <span>LinkedIn</span>
+          <i class="bi bi-arrow-up-right" aria-hidden="true"></i>
+        </a>
+        <a class="btn" href="#contato">Contato</a>
+      </div>
+    </section>
+
+    <section id="contato" aria-labelledby="contato-title">
+      <h2 id="contato-title">Contato</h2>
+      <p>Disponível para oportunidades e colaborações em desenvolvimento web.</p>
+      <ul class="contact__list">
+        <li><a href="https://github.com/HigorCamposGit" target="_blank" rel="noopener noreferrer">GitHub</a></li>
+        <li><a href="https://www.linkedin.com/in/higor-de-campos-a3187b16b/" target="_blank" rel="noopener noreferrer">LinkedIn</a></li>
+        <li><a href="mailto:higordecampos@higcamp.com">higordecampos@higcamp.com</a></li>
+      </ul>
+    </section>
   </main>
 
-  <section class="technologies">
-    <h2>Conhecimento nas Tecnologias mais Básicas do Mercado</h2>
-    <ul class="technologies__list">
-      <li class="technologies__item">
-        <img class="technologies__logo" src="assets/images/tecnologias/html-5.png" alt="Logo HTML 5">
-      </li>
-      <li class="technologies__item">
-        <img class="technologies__logo" src="assets/images/tecnologias/css-3.png" alt="Logo CSS 3">
-      </li>
-      <li class="technologies__item">
-        <img class="technologies__logo" src="assets/images/tecnologias/JavaScript.png" alt="Logo JavaScript">
-      </li>
-    </ul>
-  </section>
-
-  <section id="projetos">
-    <h2>Projetos</h2>
-    <div class="projects__container">
-      <div class="projects__card">
-        <img class="card__cover" src="assets/images/projects/josisbox.jpg" alt="Comércio de Livros e eBooks">
-        <div class="card__body">
-          <h3 class="card__title">Ecommerce (Loja Virtual)</h3>
-          <p class="card__description">Comércio de Livros e eBooks</p>
-          <ul class="card__list">
-            <li class="card__item">Listagem de favoritos.</li>
-            <li class="card__item">Carrinho de compras.</li>
-            <li class="card__item">Filtragem por preço e categoria.</li>
-          </ul>
-          <ul class="technologies__list">
-            <li class="technologies__item">
-              <img class="technologies__logo" src="assets/images/tecnologias/html-5.png" alt="Logo HTML 5">
-            </li>
-            <li class="technologies__item">
-              <img class="technologies__logo" src="assets/images/tecnologias/css-3.png" alt="Logo CSS 3">
-            </li>
-            <li class="technologies__item">
-              <img class="technologies__logo" src="assets/images/tecnologias/JavaScript.png" alt="Logo JavaScript">
-            </li>
-          </ul>
-          <div class="card__buttons">
-            <button class="btn btn--primary" type="button">
-              <span>Ver Projeto</span>
-              <i class="bi bi-arrow-up-right"></i>
-            </button>
-            <button class="btn" type="button">
-              <span>GitHub do Projeto</span>
-            </button>
-          </div>
-        </div>
-      </div>
-
-      <div class="projects__card card--reverse">
-        <img class="card__cover" src="assets/images/projects/archstil.jpg" alt="Blog de Arquitetura">
-        <div class="card__body">
-          <h3 class="card__title">Blog de Arquitetura</h3>
-          <p class="card__description">A história dos Estilos Arquitetônicos.</p>
-          <ul class="card__list">
-            <li class="card__item">Postagens relacionadas.</li>
-            <li class="card__item">Filtragem por tags e categorias.</li>
-            <li class="card__item">Biografia do autor.</li>
-          </ul>
-          <ul class="technologies__list">
-            <li class="technologies__item">
-              <img class="technologies__logo" src="assets/images/tecnologias/html-5.png" alt="Logo HTML 5">
-            </li>
-            <li class="technologies__item">
-              <img class="technologies__logo" src="assets/images/tecnologias/css-3.png" alt="Logo CSS 3">
-            </li>
-            <li class="technologies__item">
-              <img class="technologies__logo" src="assets/images/tecnologias/JavaScript.png" alt="Logo JavaScript">
-            </li>
-          </ul>
-          <div class="card__buttons">
-            <button class="btn btn--primary" type="button">
-              <span>Ver Projeto</span>
-              <i class="bi bi-arrow-up-right"></i>
-            </button>
-            <button class="btn" type="button">
-              <span>GitHub do Projeto</span>
-            </button>
-          </div>
-        </div>
-      </div>
-
-      <div class="projects__card">
-        <img class="card__cover" src="assets/images/projects/games-store.jpg" alt="Loja online de Games">
-        <div class="card__body">
-          <h3 class="card__title">Loja de Games</h3>
-          <p class="card__description">Loja online de Games.</p>
-          <ul class="card__list">
-            <li class="card__item">Jogos para Celular.</li>
-            <li class="card__item">Jogos para PC.</li>
-            <li class="card__item">Jogos para Consoles.</li>
-          </ul>
-          <ul class="technologies__list">
-            <li class="technologies__item">
-              <img class="technologies__logo" src="assets/images/tecnologias/html-5.png" alt="Logo HTML 5">
-            </li>
-            <li class="technologies__item">
-              <img class="technologies__logo" src="assets/images/tecnologias/css-3.png" alt="Logo CSS 3">
-            </li>
-            <li class="technologies__item">
-              <img class="technologies__logo" src="assets/images/tecnologias/JavaScript.png" alt="Logo JavaScript">
-            </li>
-          </ul>
-          <div class="card__buttons">
-            <button class="btn btn--primary" type="button">
-              <span>Ver Projeto</span>
-              <i class="bi bi-arrow-up-right"></i>
-            </button>
-            <button class="btn" type="button">
-              <span>GitHub do Projeto</span>
-            </button>
-          </div>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <section id="sobre">
-    <div class="about__content1">
-      <div class="about__description">
-        <h2>Sobre mim</h2>
-        <p>
-          Higor de Campos. Sou do Espectro Autista Nível 1 de Suporte. Comecei por conta própria a alterar um jogo em HTML, fui trocando cores e entendendo como funcionava; fiz cursos pelo YouTube de HTML, depois fui para o CSS e estou aprendendo JavaScript. Tenho graduação em Sistemas para Internet.
-        </p>
-        <div class="about__icons">
-          <i class="bi bi-translate"></i>
-          <strong>Inglês: Intermediário</strong>
-        </div>
-        <div class="description__buttons">
-          <a href="https://www.linkedin.com/in/higor-de-campos-a3187b16b/" target="_blank" rel="noopener noreferrer">
-            <button class="btn btn--primary" type="button">
-              <span>Meu Contato</span>
-              <i class="bi bi-arrow-up-right"></i>
-            </button>
-          </a>
-          <a href="#contato">
-            <button class="btn" type="button">
-              <span>Currículo</span>
-            </button>
-          </a>
-        </div>
-      </div>
-    </div>
-
-    <div>
-      <div>
-        <h3>Formação</h3>
-        <h4>Sistemas para Internet</h4>
-        <span>Mar 2017 - 2020</span>
-        <div class="about__icons">
-          <i class="bi bi-bank"></i>
-          <span>UniCesumar</span>
-        </div>
-      </div>
-
-      <div>
-        <h3>Cursos</h3>
-        <p>Bootcamp | Front-End na Digital Innovation One - 2024</p>
-      </div>
-    </div>
-  </section>
-
-  <section id="contato">
-    <h2>Meus Contatos</h2>
-    <p>Estou disponível para projetos e novas conexões.</p>
-    <p>Contate-me via e-mail e redes sociais.</p>
-    <ul>
-      <li>
-        <a class="menu__link" href="https://github.com/HigorCamposGit" target="_blank" rel="noopener noreferrer">
-          <i class="menu__icon bi bi-github"></i>
-          <span>GitHub</span>
-        </a>
-      </li>
-      <li>
-        <a class="menu__link" href="https://www.linkedin.com/in/higor-de-campos-a3187b16b/" target="_blank" rel="noopener noreferrer">
-          <i class="menu__icon bi bi-linkedin"></i>
-          <span>LinkedIn</span>
-        </a>
-      </li>
-      <li>
-        <a class="menu__link" href="#" target="_blank" rel="noopener noreferrer">
-          <i class="menu__icon bi bi-instagram"></i>
-          <span>Instagram</span>
-        </a>
-      </li>
-    </ul>
-    <a href="mailto:higordecampos@higcamp.com">
-      <button class="btn btn--primary" type="button">
-        <span class="email">higordecampos@higcamp.com</span>
-      </button>
-    </a>
-  </section>
-
   <footer>
-    <p>
-      © 2024. Portfólio desenvolvido para um projeto do Bootcamp DIO: "Construindo seu Portfolio Front-end do Zero"
-      <a href="https://www.dio.me/" target="_blank" rel="noopener noreferrer">Digital Innovation One</a> por
-      <a href="https://github.com/elidianaandrade" target="_blank" rel="noopener noreferrer">Elidiana Andrade</a>.
-    </p>
-  <p>Conecte-se Comigo</p>
-<p align="center">
-  <img src="https://github.com/HigorCamposGit.png" width="100px" style="border-radius: 50%;" alt="Foto de Higor de Campos" /><br />
-  <b>Projeto atualizado por:</b> <a href="https://github.com/HigorCamposGit">Higor de Campos</a>
-</p>
-
----
+    <p>&copy; 2026 Higor de Campos. Baseado no projeto do Bootcamp DIO com instrutora Elidiana Andrade.</p>
   </footer>
 </body>
 </html>
