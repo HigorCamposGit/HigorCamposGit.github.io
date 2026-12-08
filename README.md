@@ -1,4 +1,4 @@
-# Construindo seu Portfólio Front-end do Zero com HTML5, CSS3 e JavaScript
+# Construindo um Portfólio Front-end do Zero com HTML5, CSS3 e JavaScript
 
 ---
 
