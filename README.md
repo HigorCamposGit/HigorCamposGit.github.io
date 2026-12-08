@@ -26,7 +26,7 @@ Desenvolvimento completo de um portfólio web responsivo utilizando a tríade fu
 
 ## 📌 Créditos
 
-Projeto desenvolvido no âmbito dos conteúdos e direcionamentos didáticos da instrutora **Elidiana Andrade**, com base no material de referência disponível em [dio-lab-portfolio](https://github.com/elidianaandrade/dio-lab-portfolio), no contexto de formação da **Digital Innovation One (DIO)**.
+Projeto desenvolvido no âmbito dos conteúdos e direcionamentos didáticos da instrutora **Elidiana Andrade**, com base no material de referência disponível em [dio-lab-portfolio](https://github.com/elidianaandrade/dio-lab-portfolio), no contexto de desenvolvimento de: **Construindo seu Portfólio Front-end do Zero com HTML, CSS e JavaScript**, na **Digital Innovation One (DIO)**.
 
 ---
 
